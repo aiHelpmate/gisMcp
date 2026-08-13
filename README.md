@@ -1,7 +1,5 @@
 # gisMcp
 
-A Model Context Protocol (MCP) server that turns major Python GIS libraries into tools callable by LLMs — Shapely, PyProj, GeoPandas, Rasterio, and PySAL — plus data downloaders and map renderers.
-
 ## Overview
 
 gisMcp is a refactored and self-hosted fork of an upstream open-source GIS MCP server. It exposes 98 geospatial tools through one FastMCP instance over stdio (default), HTTP, or SSE transports. An LLM agent can buffer geometries, reproject coordinates, clip rasters, run spatial statistics, download real-world datasets, and render the results as maps — all through plain JSON tool calls.
