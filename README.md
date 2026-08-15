@@ -116,7 +116,3 @@ gisMcp/
 ## Related Modules
 
 Each package README covers its API in depth: [`ops`](src/gis_mcp/ops/README.md) for transformations, [`data`](src/gis_mcp/data/README.md) for data acquisition, [`maps`](src/gis_mcp/maps/README.md) for visualization, and [`store`](src/gis_mcp/store/README.md) for persistence.
-
-## Contributing
-
-Refactoring and packaging notes for contributors: each package README has a Contributing section pointing at the project-wide conventions — extend a module in `ops/*_ops.py` or `data/pipeline/*`, register tools with `@gis_mcp.tool()`, keep heavy imports inside functions, and add tests in `tests/` before submitting changes.
