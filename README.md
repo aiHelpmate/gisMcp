@@ -112,3 +112,8 @@ gisMcp/
 ├── tests/                # pytest suite
 └── pyproject.toml        # packaging, extras, entry point
 ```
+
+
+## License
+
+[MIT](LICENSE)
